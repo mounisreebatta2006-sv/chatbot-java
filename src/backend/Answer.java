@@ -12,7 +12,7 @@ import java.util.Random;
 
 /**
  *
- * @author SARK-29
+ *
  */
 public class Answer {
 
